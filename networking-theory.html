@@ -1,0 +1,412 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Networking & JavaScript Foundations</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+
+	<style>
+		.info-box {
+			background: #f9f9f9;
+			border-left: 5px solid #3498db;
+			padding: 1.5em;
+			margin: 2em 0;
+			border-radius: 6px;
+		}
+
+		.learning-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+			gap: 1.5em;
+			margin-top: 2em;
+		}
+
+		.learning-card {
+			background: #fff;
+			border-radius: 8px;
+			padding: 1.5em;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+			transition: transform .2s ease;
+		}
+
+		.learning-card:hover {
+			transform: translateY(-5px);
+		}
+
+		.learning-card h4 {
+			color: #3498db;
+			margin-bottom: .6em;
+		}
+
+		.learning-card ul {
+			margin-bottom: 0;
+		}
+
+		.badge {
+			display: inline-block;
+			background: #eaf2f8;
+			color: #2980b9;
+			padding: .3em .7em;
+			border-radius: 20px;
+			font-size: .85em;
+			margin-right: .4em;
+			margin-top: .5em;
+		}
+
+
+
+
+        .accordion {
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            margin-bottom: 1.2em;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .accordion-header {
+            padding: 1em 1.2em;
+            cursor: pointer;
+            background: #f7f9fb;
+            font-weight: 600;
+            color: #2c3e50;
+            position: relative;
+        }
+
+        .accordion-header:hover {
+            background: #eef3f7;
+        }
+
+        .accordion-header::after {
+            content: "▾";
+            position: absolute;
+            right: 20px;
+            font-size: 1.2em;
+            transition: transform 0.3s ease;
+        }
+
+        .accordion.active .accordion-header::after {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            display: none;
+            padding: 1.2em;
+            line-height: 1.7;
+            background: #ffffff;
+        }
+
+        .accordion-content p {
+            margin-bottom: 0.8em;
+        }
+
+        .networking-container {
+            max-width: 1100px;     /* giới hạn chiều ngang */
+            margin: 0 auto;        /* căn giữa */
+            padding: 0 20px;       /* chừa khoảng trống 2 bên */
+        }
+
+
+
+
+
+	</style>
+</head>
+
+
+
+
+<body class="is-preload">
+<div id="page-wrapper">
+
+	<!-- Header -->
+	<div id="header">
+		<nav id="nav">
+			<ul>
+				<li><a href="index.html">Trang chủ</a></li>
+				<li><a href="left-sidebar.html">Profile & Kỹ năng</a></li>
+				<li class="current"><a href="networking-theory.html">Networking</a></li>
+				<li><a href="right-sidebar.html">Blog cá nhân</a></li>
+				<li><a href="two-sidebar.html">Dự án Demo</a></li>
+				<li><a href="no-sidebar.html">Liên hệ</a></li>
+			</ul>
+		</nav>
+	</div>
+
+	<!-- Main -->
+	<section class="wrapper style1">
+        <div class="networking-container">
+<div class="accordion">
+	<div class="accordion-header">
+		1. How a Website Loads When You Type a URL
+	</div>
+	<div class="accordion-content">
+		<p>
+		Khi người dùng nhập một địa chỉ website vào trình duyệt và nhấn Enter,
+		rất nhiều bước đã xảy ra phía sau trước khi nội dung được hiển thị.
+		Quá trình này không chỉ đơn giản là mở một trang web.
+		</p>
+
+		<p>
+		Trình duyệt đầu tiên sẽ kiểm tra bộ nhớ cache để xem các tài nguyên
+		đã từng được tải trước đó hay chưa. Nếu có, trình duyệt có thể
+		tái sử dụng dữ liệu để tăng tốc độ tải trang.
+		</p>
+
+		<p>
+		Nếu không có dữ liệu phù hợp trong cache, trình duyệt sẽ xác định
+		địa chỉ IP của máy chủ, sau đó gửi yêu cầu lên server để lấy nội dung.
+		</p>
+
+		<p>
+		Khi server phản hồi, trình duyệt sẽ phân tích HTML, tải CSS và JavaScript,
+		sau đó hiển thị giao diện hoàn chỉnh cho người dùng.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		2. Client – Server Model in Web Applications
+	</div>
+	<div class="accordion-content">
+		<p>
+		Hầu hết các ứng dụng web hiện nay đều hoạt động dựa trên mô hình
+		Client – Server. Đây là nền tảng của lập trình mạng hiện đại.
+		</p>
+
+		<p>
+		Client thường là trình duyệt web hoặc ứng dụng di động,
+		chịu trách nhiệm hiển thị giao diện và gửi yêu cầu khi người dùng thao tác.
+		</p>
+
+		<p>
+		Server tiếp nhận yêu cầu từ client, xử lý logic nghiệp vụ,
+		truy xuất cơ sở dữ liệu và trả kết quả về.
+		</p>
+
+		<p>
+		Việc phân chia rõ ràng vai trò giữa client và server
+		giúp hệ thống dễ mở rộng và bảo trì.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		3. Role of JavaScript in Client-Side Networking
+	</div>
+	<div class="accordion-content">
+		<p>
+		JavaScript đóng vai trò quan trọng trong việc giao tiếp mạng
+		ở phía client của các website hiện đại.
+		</p>
+
+		<p>
+		Thông qua các API như fetch hoặc thư viện Axios,
+		JavaScript có thể gửi request lên server mà không cần tải lại trang.
+		</p>
+
+		<p>
+		Dữ liệu trả về thường ở dạng JSON và được JavaScript xử lý,
+		sau đó cập nhật trực tiếp lên giao diện người dùng.
+		</p>
+
+		<p>
+		Điều này giúp website trở nên mượt mà và phản hồi nhanh hơn.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		4. HTTP Request & Response Explained in Practice
+	</div>
+	<div class="accordion-content">
+		<p>
+		HTTP là giao thức chính dùng để giao tiếp giữa client và server trên web.
+		Mỗi hành động đều bắt đầu bằng một HTTP request.
+		</p>
+
+		<p>
+		Request chứa thông tin như phương thức, đường dẫn
+		và dữ liệu cần gửi lên server.
+		</p>
+
+		<p>
+		Server xử lý request và trả về HTTP response
+		bao gồm mã trạng thái và dữ liệu phản hồi.
+		</p>
+
+		<p>
+		Client dựa vào response để hiển thị nội dung
+		hoặc xử lý lỗi phù hợp.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		5. Understanding HTTP Status Codes Through Real Examples
+	</div>
+	<div class="accordion-content">
+		<p>
+		HTTP status code giúp client biết được kết quả xử lý request từ server.
+		Mỗi mã mang một ý nghĩa cụ thể.
+		</p>
+
+		<p>
+		Ví dụ, mã 200 cho biết request thành công,
+		404 cho biết tài nguyên không tồn tại,
+		và 500 cho biết lỗi phía server.
+		</p>
+
+		<p>
+		Frontend có thể dựa vào status code
+		để hiển thị thông báo phù hợp cho người dùng.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		6. Frontend and Backend Communication Flow
+	</div>
+	<div class="accordion-content">
+		<p>
+		Frontend và backend luôn phối hợp chặt chẽ
+		để tạo nên một ứng dụng web hoàn chỉnh.
+		</p>
+
+		<p>
+		Khi người dùng thao tác, frontend gửi request
+		kèm dữ liệu cần thiết lên backend.
+		</p>
+
+		<p>
+		Backend xử lý logic và trả kết quả về
+		để frontend cập nhật giao diện.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		7. Why APIs Are Important in Modern Web Development
+	</div>
+	<div class="accordion-content">
+		<p>
+		API là cầu nối giữa frontend và backend trong hệ thống web hiện đại.
+		</p>
+
+		<p>
+		API giúp tách biệt giao diện và xử lý dữ liệu,
+		tăng tính bảo mật và khả năng tái sử dụng.
+		</p>
+
+		<p>
+		Một API có thể được sử dụng cho nhiều nền tảng khác nhau
+		như web và mobile.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		8. Common Network Errors When Building Websites
+	</div>
+	<div class="accordion-content">
+		<p>
+		Lỗi mạng là điều thường gặp khi xây dựng website,
+		đặc biệt trong quá trình kết nối frontend và backend.
+		</p>
+
+		<p>
+		Một số lỗi phổ biến bao gồm sai endpoint,
+		lỗi CORS hoặc server không phản hồi.
+		</p>
+
+		<p>
+		Việc biết cách đọc lỗi trong Developer Tools
+		giúp debug nhanh và hiệu quả hơn.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		9. Basic Performance Factors That Affect Website Speed
+	</div>
+	<div class="accordion-content">
+		<p>
+		Tốc độ tải trang ảnh hưởng trực tiếp
+		đến trải nghiệm người dùng.
+		</p>
+
+		<p>
+		Hình ảnh lớn, quá nhiều request
+		và server chậm là những nguyên nhân phổ biến.
+		</p>
+
+		<p>
+		Tối ưu frontend và backend
+		giúp website hoạt động mượt mà hơn.
+		</p>
+	</div>
+</div>
+<div class="accordion">
+	<div class="accordion-header">
+		10. Security Awareness for Beginner Web Developers
+	</div>
+	<div class="accordion-content">
+		<p>
+		Bảo mật là yếu tố quan trọng trong mọi website,
+		kể cả các dự án nhỏ của sinh viên.
+		</p>
+
+		<p>
+		Sử dụng HTTPS, kiểm tra dữ liệu đầu vào
+		và không để lộ thông tin nhạy cảm
+		là những nguyên tắc cơ bản.
+		</p>
+
+		<p>
+		Có nhận thức đúng về bảo mật từ sớm
+		giúp tránh nhiều rủi ro trong tương lai.
+		</p>
+	</div>
+    </div>
+</section>
+</div>
+
+
+
+<script>
+	document.querySelectorAll('.accordion-header').forEach(header => {
+		header.addEventListener('click', () => {
+			const accordion = header.parentElement;
+			const content = header.nextElementSibling;
+
+			accordion.classList.toggle('active');
+
+			if (content.style.display === "block") {
+				content.style.display = "none";
+			} else {
+				content.style.display = "block";
+			}
+		});
+	});
+</script>
+
+
+
+</div>
+
+
+		</div>
+	</section>
+
+</div>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.dropotron.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

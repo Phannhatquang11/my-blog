@@ -1,0 +1,374 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Blog Công Nghệ</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <style>
+            /* CSS CHO BLOG DẠNG DANH SÁCH (VERTICAL LIST) */
+            .blog-list-item {
+                margin-bottom: 3em;
+                padding-bottom: 3em;
+                border-bottom: 1px solid #e0e0e0;
+            }
+            
+            .blog-list-item:last-child {
+                border-bottom: none;
+            }
+
+            .blog-list-item h3 {
+                font-size: 1.6em;
+                margin-bottom: 0.3em;
+                line-height: 1.3;
+            }
+
+            .blog-list-item h3 a {
+                color: #3d4449;
+                text-decoration: none;
+                border-bottom: none;
+                transition: color 0.2s;
+            }
+
+            .blog-list-item h3 a:hover {
+                color: #3498db; /* Màu xanh khi di chuột vào tiêu đề */
+            }
+
+            .blog-meta {
+                display: block;
+                font-family: 'Georgia', serif;
+                font-style: italic;
+                color: #888;
+                font-size: 0.9em;
+                margin-bottom: 1.2em;
+            }
+
+            .blog-list-item .image {
+                display: block;
+                margin-bottom: 1.5em;
+                border-radius: 6px;
+                overflow: hidden;
+                border: 1px solid #eee;
+            }
+
+            .blog-list-item .image img {
+                width: 100%;
+                transition: transform 0.3s ease;
+            }
+
+            .blog-list-item .image:hover img {
+                transform: scale(1.03); /* Zoom nhẹ khi di chuột vào ảnh */
+            }
+
+            .blog-summary {
+                font-size: 1em;
+                line-height: 1.8;
+                color: #555;
+                text-align: justify;
+            }
+        </style>
+    </head>
+    <body class="is-preload">
+        <div id="page-wrapper">
+
+            <div id="header">
+                   
+                    <nav id="nav">
+                        <ul>
+                            <li><a href="index.html">Trang chủ</a></li>
+                            <li><a href="left-sidebar.html">Profile & Kỹ năng</a></li>
+                            <li><a href="networking-theory.html">Networking</a></li>
+                            <li class="current"><a href="right-sidebar.html">Blog cá nhân</a></li>
+                            <li><a href="two-sidebar.html">Dự án Demo</a></li>
+                            <li><a href="no-sidebar.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+            <section class="wrapper style1">
+                    <div class="container">
+                        <div class="row gtr-200">
+                            
+                            <div class="col-8 col-12-narrower">
+                                <div id="content">
+                                    <header>
+                                        <h2>Blog Feed</h2>
+                                        <p>Cập nhật kiến thức và góc nhìn công nghệ mới nhất.</p>
+                                    </header>
+                                    <br>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#java">Lộ trình học Java Backend: Từ Zero đến Hero</a></h3>
+                                            <span class="blog-meta">15/12/2025 | Chuyên mục: Coding</span>
+                                        </header>
+                                        <a href="blog-details.html#java" class="image featured"><img src="images\java.png" alt="Java Roadmap" /></a>
+                                        <p class="blog-summary">Phân tích sâu về tư duy cốt lõi khi học Java: Tại sao nên bắt đầu với JDBC trước khi học Spring Boot? Những sai lầm kinh điển của sinh viên năm nhất khi vội vàng chạy theo framework mà bỏ quên nền tảng JVM.</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#flutter">TCP vs UDP: Cuộc chiến giữa "Chắc chắn" và "Tốc độ"</a></h3>
+                                            <span class="blog-meta">14/12/2025 | Chuyên mục: Coding</span>
+                                        </header>
+                                        <a href="blog-details.html#flutter" class="image featured"><img src="images\tcp vs udp.png" alt="Flutter vs React" /></a>
+                                        <p class="blog-summary">Khi bước chân vào lập trình mạng (Socket Programming), câu hỏi đầu tiên bạn phải đối mặt là: "Nên dùng TCP hay UDP?".</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#subnet">HTTP vs WebSocket: Khi nào website cần Real-time?</a></h3>
+                                            <span class="blog-meta">12/12/2025 | Chuyên mục: Network</span>
+                                        </header>
+                                        <a href="blog-details.html#subnet" class="image featured"><img src="images\http vs websocket.jpg" alt="Subnetting Tips" /></a>
+                                        <p class="blog-summary">Chọn WebSocket khi ứng dụng đòi hỏi tương tác liên tục và cập nhật tức thời, còn HTTP đủ cho các tác vụ lấy/gửi dữ liệu không thường xuyên. </p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#gym">Tại sao Backend Dev phải biết cấu hình Nginx?</a></h3>
+                                            <span class="blog-meta">10/12/2025 | Chuyên mục: Lifestyle</span>
+                                        </header>
+                                        <a href="blog-details.html#gym" class="image featured"><img src="images\nginx.png" alt="Gym for Dev" /></a>
+                                        <p class="blog-summary">Nginx giúp Backend Dev xây dựng các ứng dụng mạnh mẽ, có khả năng mở rộng, an toàn và hoạt động hiệu quả hơn, là kỹ năng thiết yếu trong môi trường production hiện đại.</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#gpu">Tối ưu hóa GTX 1650: Chiến game AAA mượt mà</a></h3>
+                                            <span class="blog-meta">08/12/2025 | Chuyên mục: Hardware</span>
+                                        </header>
+                                        <a href="blog-details.html#gpu" class="image featured"><img src="images\nvidia.jpg" alt="Undervolt GPU" /></a>
+                                        <p class="blog-summary">Hướng dẫn kỹ thuật Undervolt để giảm nhiệt độ GPU và cách sử dụng các công nghệ Upscale như FSR/XeSS để tăng FPS cho các tựa game nặng như Elden Ring hay Cyberpunk.</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#game">Review Where Winds Meet: Đỉnh cao Wuxia Open World</a></h3>
+                                            <span class="blog-meta">05/12/2025 | Chuyên mục: Gaming</span>
+                                        </header>
+                                        <a href="blog-details.html#game" class="image featured"><img src="images\Where-Winds-Meet-Release.png" alt="Where Winds Meet" /></a>
+                                        <p class="blog-summary">Trải nghiệm 50 giờ chơi: Cơ chế chiến đấu tự do, đồ họa tuyệt đẹp và những điểm trừ về tối ưu hóa mà game thủ máy yếu cần lưu ý.</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#pc">Tự Build PC Gaming giá rẻ dưới 10 triệu đồng</a></h3>
+                                            <span class="blog-meta">01/12/2025 | Chuyên mục: Hardware</span>
+                                        </header>
+                                        <a href="blog-details.html#pc" class="image featured"><img src="images\cam-nang-build-pc-1.jpg" alt="Build PC" /></a>
+                                        <p class="blog-summary">Tư vấn cấu hình "ngon bổ rẻ" chiến tốt League of Legends và CS:GO. Cách chọn linh kiện cũ (2nd) sao cho an toàn và hiệu năng cao nhất.</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#cleancode">Clean Code: Tại sao code chạy được thôi là chưa đủ?</a></h3>
+                                            <span class="blog-meta">28/11/2025 | Chuyên mục: Coding Best Practice</span>
+                                        </header>
+                                        <a href="blog-details.html#cleancode" class="image featured"><img src="images\download.jpg" alt="Clean Code" /></a>
+                                        <p class="blog-summary">"Bất cứ ai cũng có thể viết code cho máy tính hiểu. Lập trình viên giỏi viết code cho con người hiểu." Các quy tắc đặt tên biến, hàm và tư duy DRY để code không trở thành "mớ rác".</p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#google">Kỹ năng Google: Thứ quan trọng hơn cả thuộc lòng Code</a></h3>
+                                            <span class="blog-meta">25/11/2025 | Chuyên mục: Skills</span>
+                                        </header>
+                                        <a href="blog-details.html#google" class="image featured"><img src="images\google.jpg" alt="Google Skills" /></a>
+                                        <p class="blog-summary">Làm sao để tìm ra lỗi (Bug) nhanh nhất? Cách sử dụng StackOverflow và tài liệu chính hãng hiệu quả thay vì copy code mù quáng.</p>
+                                    </article>
+
+                                    <div style="text-align: center; margin-top: 3em;">
+                                        <a href="#" class="button alt">Xem thêm bài viết cũ</a>
+                                    </div>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#socket">Java Socket Programming: Xây dựng Chat TCP cơ bản</a></h3>
+                                            <span class="blog-meta">20/12/2025 | Chuyên mục: Java & Network</span>
+                                        </header>
+                                        <a href="blog-details.html#socket" class="image featured"><img src="images\socket.png" alt="Java Socket" /></a>
+                                        <p class="blog-summary">
+                                        Giới thiệu cách Java sử dụng ServerSocket và Socket để xây dựng ứng dụng chat client–server, hiểu rõ luồng dữ liệu TCP và blocking I/O.
+                                        </p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#client-server">Mô hình Client – Server trong lập trình mạng</a></h3>
+                                            <span class="blog-meta">19/12/2025 | Chuyên mục: Network Programming</span>
+                                        </header>
+                                        <a href="blog-details.html#client-server" class="image featured"><img src="images\Client.jpg" alt="Client Server" /></a>
+                                        <p class="blog-summary">
+                                        Phân tích kiến trúc Client–Server, cách phân chia trách nhiệm giữa client và server trong các hệ thống mạng hiện đại.
+                                        </p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#thread">Multithreading trong Java Server</a></h3>
+                                            <span class="blog-meta">18/12/2025 | Chuyên mục: Java Core</span>
+                                        </header>
+                                        <a href="blog-details.html#thread" class="image featured"><img src="images\java-multithread.png" alt="Java Thread" /></a>
+                                        <p class="blog-summary">
+                                        Tại sao server Java cần đa luồng? Cách sử dụng Thread và ExecutorService để xử lý nhiều client cùng lúc.
+                                        </p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#eventloop">JavaScript Event Loop: Cơ chế bất đồng bộ</a></h3>
+                                            <span class="blog-meta">17/12/2025 | Chuyên mục: JavaScript</span>
+                                        </header>
+                                        <a href="blog-details.html#eventloop" class="image featured"><img src="images\event-loop.jpeg" alt="JS Event Loop" /></a>
+                                        <p class="blog-summary">
+                                        Giải thích Call Stack, Callback Queue, Microtask Queue và cách JavaScript xử lý bất đồng bộ.
+                                        </p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#fetch">Fetch API vs Axios: Nên dùng cái nào?</a></h3>
+                                            <span class="blog-meta">16/12/2025 | Chuyên mục: JavaScript</span>
+                                        </header>
+                                        <a href="blog-details.html#fetch" class="image featured"><img src="images\Axios-la-gi-2.jpg" alt="Fetch API" /></a>
+                                        <p class="blog-summary">
+                                        So sánh Fetch API thuần JavaScript với Axios: cú pháp, xử lý lỗi và khả năng mở rộng.
+                                        </p>
+                                    </article>
+
+                                    <article class="blog-list-item">
+                                        <header>
+                                            <h3><a href="blog-details.html#rest">RESTful API & HTTP Methods</a></h3>
+                                            <span class="blog-meta">15/12/2025 | Chuyên mục: Network & Web</span>
+                                        </header>
+                                        <a href="blog-details.html#rest" class="image featured"><img src="images\http-method-for-restful-apis.png" alt="REST API" /></a>
+                                        <p class="blog-summary">
+                                        Tổng quan RESTful API, ý nghĩa các phương thức GET, POST, PUT, DELETE trong hệ thống web hiện đại.
+                                        </p>
+                                    </article>
+
+
+
+
+
+                                </div>
+                            </div>
+
+                            <div class="col-4 col-12-narrower">
+                                <div id="sidebar">
+
+                                    <section>
+                                        <h3>Tìm kiếm</h3>
+                                        <form method="post" action="#">
+                                            <div class="row gtr-50">
+                                                <div class="col-12">
+                                                    <input type="text" name="query" placeholder="Nhập từ khóa..." />
+                                                </div>
+                                                <div class="col-12">
+                                                    <a href="#" class="button alt" style="width: 100%">Search</a>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </section>
+
+                                    <section>
+                                        <h3>Chuyên mục</h3>
+                                        <ul class="links">
+                                            <li><a href="#">Coding & Java</a> (12)</li>
+                                            <li><a href="#">Network & System</a> (8)</li>
+                                            <li><a href="#">PC Hardware</a> (15)</li>
+                                            <li><a href="#">Gaming</a> (5)</li>
+                                            <li><a href="#">Lifestyle & Gym</a> (4)</li>
+                                        </ul>
+                                    </section>
+
+                                    <section>
+                                        <h3>Bài viết xem nhiều</h3>
+                                        <ul class="links">
+                                            <li>
+                                                <a href="#">Sửa lỗi Full Disk 100% Win 10</a><br>
+                                                <span style="font-size: 0.8em; color: #999;">15k views</span>
+                                            </li>
+                                            <li>
+                                                <a href="#">Tổng hợp phím tắt VS Code</a><br>
+                                                <span style="font-size: 0.8em; color: #999;">12k views</span>
+                                            </li>
+                                            <li>
+                                                <a href="#">Lộ trình Frontend 2025</a><br>
+                                                <span style="font-size: 0.8em; color: #999;">10k views</span>
+                                            </li>
+                                        </ul>
+                                    </section>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            <div id="footer">
+                    <div class="container">
+                        <div class="row">
+                            <section class="col-3 col-6-narrower col-12-mobilep">
+                                <h3>Liên kết hữu ích</h3>
+                                <ul class="links">
+                                    <li><a href="#">Tài liệu học Java</a></li>
+                                    <li><a href="#">Thủ thuật máy tính</a></li>
+                                    <li><a href="#">GitHub của tôi</a></li>
+                                    <li><a href="#">Dự án đã làm</a></li>
+                                </ul>
+                            </section>
+                            <section class="col-3 col-6-narrower col-12-mobilep">
+                                <h3>Mạng xã hội</h3>
+                                <ul class="links">
+                                    <li><a href="#">Facebook</a></li>
+                                    
+                                    <li><a href="#">GitHub</a></li
+                                   >
+                                </ul>
+                            </section>
+                            <section class="col-6 col-12-narrower">
+                                <h3>Gửi tin nhắn cho tôi</h3>
+                                <form>
+                                    <div class="row gtr-50">
+                                        <div class="col-6 col-12-mobilep">
+                                            <input type="text" name="name" id="name" placeholder="Họ và tên" />
+                                        </div>
+                                        <div class="col-6 col-12-mobilep">
+                                            <input type="email" name="email" id="email" placeholder="Email" />
+                                        </div>
+                                        <div class="col-12">
+                                            <textarea name="message" id="message" placeholder="Nội dung tin nhắn" rows="5"></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <ul class="actions">
+                                                <li><input type="submit" class="button alt" value="Gửi tin nhắn" /></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </form>
+                            </section>
+                        </div>
+                    </div>
+
+                    <div class="copyright">
+                            <ul class="menu">
+                                <li>&copy; Bản quyền thuộc về Quangvig.</li>
+                            </ul>
+                        </div>
+
+                </div>
+
+        </div>
+
+        <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.dropotron.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+
+    </body>
+</html>

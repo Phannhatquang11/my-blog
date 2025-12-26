@@ -1,0 +1,349 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Dự án Demo</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        
+        <style>
+            /* CSS TÙY CHỈNH CHO PROJECT CARD (Dạng danh sách dọc) */
+            .project-card {
+                background: #fff;
+                border: 1px solid #e1e4e8;
+                border-radius: 8px;
+                overflow: hidden;
+                margin-bottom: 2.5em; /* Khoảng cách giữa các dự án lớn hơn */
+                box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            .project-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+                border-color: #3498db;
+            }
+
+            .project-card .image {
+                margin: 0;
+                width: 100%;
+                height: 250px; /* Ảnh to hơn để nhìn rõ chi tiết */
+                overflow: hidden;
+                border-bottom: 1px solid #eee;
+            }
+
+            .project-card .image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s;
+            }
+
+            .project-card:hover .image img {
+                transform: scale(1.05);
+            }
+
+            .card-body {
+                padding: 25px;
+            }
+
+            .card-body h3 {
+                margin-top: 0;
+                margin-bottom: 0.5em;
+                font-size: 1.4em; /* Tiêu đề to hơn */
+                color: #2c3e50;
+                font-weight: 700;
+            }
+
+            .project-desc {
+                font-size: 1em;
+                color: #555;
+                margin-bottom: 20px;
+                line-height: 1.6;
+            }
+
+            /* Tech Stack Badge */
+            .tech-stack {
+                margin-bottom: 15px;
+            }
+
+            .tech-badge {
+                display: inline-block;
+                background: #f1f8ff;
+                color: #0366d6;
+                border: 1px solid #c8e1ff;
+                padding: 4px 10px;
+                border-radius: 20px; /* Bo tròn kiểu viên thuốc */
+                font-size: 0.8em;
+                font-weight: 600;
+                margin-right: 5px;
+                margin-bottom: 5px;
+            }
+
+            /* Feature List */
+            .feature-list {
+                background: #f9f9f9;
+                padding: 15px;
+                border-radius: 6px;
+                border-left: 4px solid #3498db;
+            }
+            .feature-list h4 {
+                font-size: 0.9em;
+                font-weight: bold;
+                margin-bottom: 0.5em;
+            }
+            .feature-list ul {
+                margin: 0;
+                padding-left: 1.2em;
+                font-size: 0.9em;
+                color: #666;
+            }
+
+            /* Sidebar Widget Styles */
+            .sidebar-widget {
+                margin-bottom: 2em;
+                padding-bottom: 2em;
+                border-bottom: 1px solid #eee;
+            }
+            .sidebar-widget:last-child {
+                border-bottom: none;
+            }
+        </style>
+    </head>
+    <body class="is-preload">
+        <div id="page-wrapper">
+
+            <div id="header">
+
+                    
+
+                    <nav id="nav">
+                            <ul>
+                                <li><a href="index.html">Trang chủ</a></li>
+                                <li><a href="left-sidebar.html">Profile & Kỹ năng</a></li>
+                                <li><a href="networking-theory.html">Networking</a></li>
+                                <li><a href="right-sidebar.html">Blog cá nhân</a></li>
+                                <li class="current"><a href="two-sidebar.html">Dự án Demo</a></li>
+                                <li><a href="no-sidebar.html">Liên hệ</a></li>
+                            </ul>
+                        </nav>
+
+                </div>
+
+            <section class="wrapper style1">
+                    <div class="container">
+                        <div class="row gtr-200">
+                            
+                            <div class="col-3 col-12-narrower">
+                                <div id="sidebar1">
+
+                                    <div class="sidebar-widget">
+                                        <h3>Lọc theo Nền tảng</h3>
+                                        <ul class="links">
+                                            <li><a href="#">💻 Desktop App (WinForm/Java)</a></li>
+                                            <li><a href="#">📱 Mobile App (Flutter)</a></li>
+                                            <li><a href="#">🌐 Website (NodeJS/HTML)</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="sidebar-widget">
+                                        <h3>Tech Stack Chính</h3>
+                                        <p>Các công nghệ tôi sử dụng thành thạo nhất trong các dự án này:</p>
+                                        <div style="display: flex; flex-wrap: wrap; gap: 5px;">
+                                            <span class="tech-badge" style="background: #e7f6e7; color: #0f9d58; border-color: #b7e1cd;">Java</span>
+                                            <span class="tech-badge" style="background: #e7f6e7; color: #0f9d58; border-color: #b7e1cd;">C#</span>
+                                            <span class="tech-badge" style="background: #fff0f5; color: #d63384; border-color: #f8d7da;">Flutter</span>
+                                            <span class="tech-badge" style="background: #fff3cd; color: #856404; border-color: #ffeeba;">SQL</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            
+                            <div class="col-6 col-12-narrower imp-narrower">
+                                <div id="content">
+
+                                    <header>
+                                        <h2>Dự án Tiêu biểu</h2>
+                                        <p>Các sản phẩm phần mềm tôi đã xây dựng từ A-Z.</p>
+                                    </header>
+
+                                    <article class="project-card">
+                                        <a href="#" class="image"><img src="images\gym.jpg" alt="Gym Master" /></a>
+                                        <div class="card-body">
+                                            <h3>Hệ thống Quản lý Gym Master</h3>
+                                            <div class="tech-stack">
+                                                <span class="tech-badge">C# / WinForm</span>
+                                                <span class="tech-badge">SQL Server</span>
+                                                <span class="tech-badge">IoT / Serial Port</span>
+                                            </div>
+                                            <p class="project-desc">Phần mềm Desktop quản lý phòng tập, tích hợp phần cứng để kiểm soát ra vào tự động qua cổng Serial Port và quản lý doanh thu.</p>
+                                            
+                                            <div class="feature-list">
+                                                <h4>Tính năng chính:</h4>
+                                                <ul>
+                                                    <li>Check-in/Check-out tự động bằng vân tay.</li>
+                                                    <li>Quản lý hội viên & gói tập (Ngày/Tháng/Năm).</li>
+                                                    <li>Báo cáo doanh thu Real-time.</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </article>
+
+                                    <article class="project-card">
+                                        <a href="#" class="image"><img src="images\go gym.jpg" alt="GoFit App" /></a>
+                                        <div class="card-body">
+                                            <h3>GoFit - Personal Trainer App</h3>
+                                            <div class="tech-stack">
+                                                <span class="tech-badge">Flutter</span>
+                                                <span class="tech-badge">Firebase</span>
+                                                <span class="tech-badge">REST API</span>
+                                            </div>
+                                            <p class="project-desc">Ứng dụng di động đa nền tảng (iOS/Android) hỗ trợ tập luyện cá nhân hóa, tính toán chỉ số TDEE/BMI.</p>
+                                            
+                                            <div class="feature-list">
+                                                <h4>Tính năng chính:</h4>
+                                                <ul>
+                                                    <li>Gợi ý lộ trình tập theo tạng người (Ecto/Meso/Endo).</li>
+                                                    <li>Tracking Calo & Dinh dưỡng hàng ngày.</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </article>
+
+                                    <article class="project-card">
+                                        <a href="#" class="image"><img src="images\sup.jpg" alt="SupStore" /></a>
+                                        <div class="card-body">
+                                            <h3>SupStore - E-commerce Platform</h3>
+                                            <div class="tech-stack">
+                                                <span class="tech-badge">Node.js</span>
+                                                <span class="tech-badge">MongoDB</span>
+                                                <span class="tech-badge">Redis</span>
+                                            </div>
+                                            <p class="project-desc">Website thương mại điện tử chuyên cung cấp thực phẩm bổ sung. Xây dựng theo mô hình Microservices.</p>
+                                        </div>
+                                    </article>
+
+                                    <article class="project-card">
+                                        <a href="#" class="image"><img src="images\3.png" alt="KanjiWeb" /></a>
+                                        <div class="card-body">
+                                            <h3>Web Kanji</h3>
+                                            <div class="tech-stack">
+                                                <span class="tech-badge">Docker</span>
+                                                <span class="tech-badge">VS Code</span>
+
+                                                <span class="tech-badge">PostgreSQL</span>
+                                                <span class="tech-badge">CNN</span>
+                                            </div>
+                                            <p class="project-desc">Hệ thống cho phép người dùng luyện viết trực tiếp trên nền tảng web thông qua bảng vẽ điện tử (Canvas).</p>
+                                        </div>
+                                    </article>
+
+                                </div>
+                            </div>
+                            
+                            <div class="col-3 col-12-narrower">
+                                <div id="sidebar2">
+
+                                    <div class="sidebar-widget">
+                                        <h3>GitHub Activity</h3>
+                                        <p>Thống kê đóng góp mã nguồn:</p>
+                                        <ul class="links">
+                                            <li><i class="fas fa-code-branch"></i> <strong>Repositories:</strong> 15</li>
+                                            <li><i class="fas fa-check"></i> <strong>Commits:</strong> 230+</li>
+                                            <li><i class="fas fa-star"></i> <strong>Stars:</strong> 12</li>
+                                        </ul>
+                                        <footer>
+                                            <a href="#" class="button icon brands fa-github" style="width: 100%">Xem GitHub</a>
+                                        </footer>
+                                    </div>
+
+                                    <div class="sidebar-widget">
+                                        <h3>Dịch vụ Freelance</h3>
+                                        <p>Ngoài coding, tôi còn cung cấp các dịch vụ IT:</p>
+                                        <ul class="links">
+                                            <li><a href="no-sidebar.html">🛠️ Build PC Gaming </a></li>
+                                            <li><a href="no-sidebar.html">💻 Cài Win & Office bản quyền</a></li>
+                                            <li><a href="no-sidebar.html">⚙️ Tối ưu hóa máy tính (Debloat)</a></li>
+                                        </ul>
+                                        <footer>
+                                            <a href="no-sidebar.html" class="button alt icon solid fa-envelope" style="width: 100%"></a>
+                                        </footer>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            <div id="footer">
+                    <div class="container">
+                        <div class="row">
+                            <section class="col-3 col-6-narrower col-12-mobilep">
+                                <h3>Liên kết hữu ích</h3>
+                                <ul class="links">
+                                    <li><a href="#">Tài liệu học Java</a></li>
+                                    <li><a href="#">Thủ thuật máy tính</a></li>
+                                    <li><a href="#">GitHub của tôi</a></li>
+                                    <li><a href="#">Dự án đã làm</a></li>
+                                </ul>
+                            </section>
+                            <section class="col-3 col-6-narrower col-12-mobilep">
+                                <h3>Mạng xã hội</h3>
+                                <ul class="links">
+                                    <li><a href="#">Facebook</a></li>
+                                    <li><a href="#">GitHub</a></li>
+                                </ul>
+                            </section>
+                            <section class="col-6 col-12-narrower">
+                                <h3>Gửi tin nhắn cho tôi</h3>
+                                <form>
+                                    <div class="row gtr-50">
+                                        <div class="col-6 col-12-mobilep">
+                                            <input type="text" name="name" id="name" placeholder="Họ và tên" />
+                                        </div>
+                                        <div class="col-6 col-12-mobilep">
+                                            <input type="email" name="email" id="email" placeholder="Email" />
+                                        </div>
+                                        <div class="col-12">
+                                            <textarea name="message" id="message" placeholder="Nội dung tin nhắn" rows="5"></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <ul class="actions">
+                                                <li><input type="submit" class="button alt" value="Gửi tin nhắn" /></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </form>
+                            </section>
+                        </div>
+                    </div>
+
+                    <ul class="icons">
+                            
+                            <li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+                            <li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+                            
+
+                    <div class="copyright">
+                            <ul class="menu">
+                                <li>&copy; Bản quyền thuộc về Quangvig.</li>
+                            </ul>
+                        </div>
+
+                </div>
+
+        </div>
+
+        <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.dropotron.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+
+    </body>
+</html>

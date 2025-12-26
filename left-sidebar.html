@@ -1,0 +1,487 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Profile & Kỹ năng </title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <style>
+            /* Style cho các khối kỹ năng */
+            .skill-box {
+                background-color: #f4f4f4; /* Màu nền nhẹ */
+                padding: 1.5em;
+                border-radius: 8px; /* Bo góc */
+                height: 100%; /* Chiều cao bằng nhau trong cùng một hàng */
+                box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Đổ bóng nhẹ */
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+            }
+
+            .skill-box:hover {
+                transform: translateY(-3px); /* Hiệu ứng nổi lên khi di chuột */
+                box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            }
+
+            .skill-box h4 {
+                color: #3498db; /* Màu tiêu đề xanh dương */
+                margin-bottom: 1em;
+                border-bottom: 2px solid #e0e0e0;
+                padding-bottom: 0.5em;
+            }
+
+            /* Style cho danh sách kỹ năng có icon */
+            .skill-list li {
+                margin-bottom: 0.8em;
+                display: flex;
+                align-items: flex-start;
+            }
+
+            .skill-list li i {
+                color: #27ae60; /* Màu icon xanh lá */
+                margin-right: 0.6em;
+                font-size: 1.1em;
+                margin-top: 0.2em; /* Căn chỉnh icon với dòng đầu tiên của văn bản */
+            }
+
+            /* Style cho các khối dự án */
+            .project-card {
+                display: flex;
+                align-items: flex-start;
+                background: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 8px;
+                padding: 1.2em;
+                margin-bottom: 1.2em;
+                transition: border-color 0.2s ease;
+            }
+
+            .project-card:hover {
+                border-color: #3498db; /* Đổi màu viền khi di chuột */
+            }
+
+            .project-card i {
+                font-size: 2em;
+                color: #e67e22; /* Màu icon cam */
+                margin-right: 0.8em;
+                flex-shrink: 0; /* Ngăn icon bị co lại */
+            }
+
+            .project-card h4 {
+                margin-bottom: 0.5em;
+                font-size: 1.1em;
+            }
+
+            .project-card p {
+                margin-bottom: 0;
+                font-size: 0.95em;
+                color: #666;
+            }
+
+            .certificate-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 1.2em;
+                margin-top: 1em;
+            }
+
+            .certificate-card {
+                background: #fff;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+                transition: transform 0.2s ease;
+            }
+
+            .certificate-card:hover {
+                transform: translateY(-4px);
+            }
+
+            .certificate-card img {
+                width: 100%;
+                height: 140px;
+                object-fit: cover;
+            }
+
+            .certificate-card .info {
+                padding: 0.8em;
+            }
+
+            .certificate-card h4 {
+                font-size: 1em;
+                margin-bottom: 0.3em;
+            }
+
+            .certificate-card p {
+                font-size: 0.9em;
+                color: #666;
+            }
+
+
+            /* Modal phóng to ảnh */
+            .img-modal {
+                display: none;
+                position: fixed;
+                z-index: 9999;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0,0,0,0.85);
+                justify-content: center;
+                align-items: center;
+            }
+
+            .img-modal img {
+                max-width: 85%;
+                max-height: 85%;
+                border-radius: 10px;
+                box-shadow: 0 0 25px rgba(0,0,0,0.5);
+                animation: zoomIn 0.3s ease;
+            }
+
+            /* Nút đóng */
+            .img-modal .close {
+                position: absolute;
+                top: 20px;
+                right: 35px;
+                font-size: 40px;
+                color: #fff;
+                cursor: pointer;
+            }
+
+            /* Animation */
+            @keyframes zoomIn {
+                from {
+                    transform: scale(0.7);
+                    opacity: 0;
+                }
+                to {
+                    transform: scale(1);
+                    opacity: 1;
+                }
+            }
+
+            /* Cursor cho ảnh chứng chỉ */
+            .certificate-card img {
+                cursor: pointer;
+            }
+
+
+
+
+        </style>
+    </head>
+
+    <!-- Certificate Modal -->
+    <div id="imgModal" class="img-modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+
+
+
+
+    <body class="is-preload">
+        <div id="page-wrapper">
+
+            <div id="header">
+
+
+                    <nav id="nav">
+                            <ul>
+                                <li><a href="index.html">Trang chủ</a></li>
+                                <li class="current"><a href="left-sidebar.html">Profile & Kỹ năng</a></li>
+                                <li><a href="networking-theory.html">Networking</a></li>
+                                <li><a href="right-sidebar.html">Blog cá nhân</a></li>
+                                <li><a href="two-sidebar.html">Dự án Demo</a></li>
+                                <li><a href="no-sidebar.html">Liên hệ</a></li>
+                            </ul>
+                        </nav>
+
+                </div>
+
+            <section class="wrapper style1">
+                    <div class="container">
+                        <div class="row gtr-200">
+                            
+                            <div class="col-4 col-12-narrower">
+                                <div id="sidebar">
+
+                                    <section>
+                                            <h3>Thông tin tóm tắt</h3>
+                                            <p><strong>Chuyên ngành:</strong> Công nghệ phần mềm<br>
+                                            <strong>Định hướng:</strong> Java Backend & Game Dev<br>
+                                            <strong>Trạng thái:</strong> Open for Freelance</p>
+                                            
+                                            <footer>
+                                                <a href="#footer" class="button">Kết nối Facebook / GitHub</a>
+                                            </footer>
+                                        </section>
+
+                                    <section>
+                                            <h3>Sở thích & Đam mê</h3>
+                                            <ul class="links">
+                                                <li>
+                                                    <a href="#">Hardcore Gaming</a><br>
+                                                    <span style="font-size: 0.9em; color: #666;">
+                                                        Tôi dành thời gian rảnh để khám phá các thế giới ảo
+                                                        <ul style="margin-top: 0.5em; padding-left: 1.2em;">
+                                                            
+                                                        </ul>
+                                                    </span>
+                                                </li>
+                                                <li>
+                                                    <a href="#">PC Building</a><br>
+                                                    <span style="font-size: 0.9em; color: #666;">Thích tự tay lắp ráp, đi dây và tối ưu phần cứng máy tính.</span>
+                                                </li>
+                                            </ul>
+                                        </section>
+
+                                </div>
+                            </div>
+
+                            <div class="col-8 col-12-narrower imp-narrower">
+                                <div id="content">
+
+                                    <article>
+                                            <header>
+                                                <h2>Software Engineering Student</h2>
+                                                <p>Định hướng Java Backend Developer • Tư duy hệ thống • Đam mê phát triển bền vững</p>
+                                            </header>
+
+                                            <span class="image featured"><img src="images\5.png" alt="" /></span>
+
+                                                <h3>Mục tiêu nghề nghiệp</h3>
+                                                <p>
+                                                Tôi định hướng phát triển theo con đường <strong>Freelancer công nghệ</strong>, 
+                                                không bó hẹp trong một môi trường cố định mà chủ động lựa chọn dự án phù hợp để nâng cao năng lực thực tế.
+                                                </p>
+
+                                                <p>
+                                                Trong giai đoạn hiện tại, tôi tập trung song song vào hai mảng:
+                                                </p>
+
+                                                <ul>
+                                                    <li>
+                                                        <strong>Phát triển phần mềm:</strong> 
+                                                        Xây dựng các hệ thống Java Backend, ứng dụng Desktop, Web cơ bản và Game indie phục vụ học tập & thực hành.
+                                                    </li>
+                                                    <li>
+                                                        <strong>Dịch vụ kỹ thuật máy tính:</strong> 
+                                                        Tư vấn cấu hình, lắp ráp PC, tối ưu hiệu năng cho người dùng phổ thông và game thủ.
+                                                    </li>
+                                                </ul>
+
+                                                <p>
+                                                Tôi tin rằng việc hiểu rõ cả <strong>phần mềm (Software)</strong> lẫn <strong>phần cứng (Hardware)</strong>
+                                                giúp tôi tiếp cận vấn đề một cách toàn diện và thực tế hơn.
+                                                </p>
+
+
+                                            <h3>Kỹ năng chuyên môn</h3>
+                                            <p>Dưới đây là các công cụ và ngôn ngữ tôi sử dụng thường xuyên trong các dự án học tập và làm việc:</p>
+
+                                            <div class="row gtr-uniform">
+                                                <div class="col-6 col-12-mobile">
+                                                    <div class="skill-box">
+                                                        <h4>1. Ngôn ngữ & Nền tảng</h4>
+                                                        <ul class="skill-list fa-ul" style="margin-left: 0;">
+                                                            <li><i class="fas fa-check-circle"></i><strong>Java (Chuyên sâu):</strong> Java Core, Swing GUI, OOP.</li>
+                                                            <li><i class="fas fa-check-circle"></i><strong>Web Frontend:</strong> HTML5, CSS3 (Cơ bản).</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-6 col-12-mobile">
+                                                    <div class="skill-box">
+                                                        <h4>2. Cơ sở dữ liệu</h4>
+                                                        <ul class="skill-list fa-ul" style="margin-left: 0;">
+                                                            <li><i class="fas fa-database"></i><strong>MySQL:</strong> Thiết kế bảng, viết Query, kết nối JDBC.</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12">
+                                                    <div class="skill-box">
+                                                        <h4>3. Công cụ (Tools) & IDE</h4>
+                                                        <ul class="skill-list fa-ul" style="margin-left: 0;">
+                                                            <li><i class="fas fa-terminal"></i><strong>VS Code:</strong> Code Web và Script nhẹ.</li>
+                                                            <li><i class="fas fa-cube"></i><strong>NetBeans / IntelliJ:</strong> Chuyên trị các dự án Java lớn.</li>
+                                                            <li><i class="fab fa-git-alt"></i><strong>Git/GitHub:</strong> Quản lý mã nguồn.</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+
+
+                                            <h3>Chứng chỉ & Khóa học</h3>
+                                            <p>
+                                            Các chứng chỉ dưới đây thể hiện quá trình học tập nghiêm túc và định hướng phát triển lâu dài của tôi:
+                                            </p>
+
+                                            <div class="certificate-grid">
+
+                                                <div class="certificate-card">
+                                                    <img src="images\B1.jpg"
+                                                        alt="CEF B1"
+                                                        onclick="openModal(this.src)">
+
+                                                    <div class="info">
+                                                        <h4>CEF B1</h4>
+                                                        <p>Chứng chỉ năng lực tiếng Anh theo khung Châu Âu</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="certificate-card">
+                                                    <img src="images\LN.jpg"
+                                                        alt="LN"
+                                                        onclick="openModal(this.src)">                                                    <div class="info">
+                                                        <h4>Kỹ năng giao tiếp & làm việc nhóm</h4>
+                                                        <p>KN1 – Tư duy teamwork & trình bày</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="certificate-card">
+                                                    <img src="images\basic.png"
+                                                        alt="BS"
+                                                        onclick="openModal(this.src)">                                                    <div class="info">
+                                                        <h4>Networking Basics</h4>
+                                                        <p>Nền tảng mạng máy tính, TCP/IP, mô hình OSI</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="certificate-card">
+                                                    <img src="images\1.png"
+                                                        alt="jv 1"
+                                                        onclick="openModal(this.src)">                                                    <div class="info">
+                                                        <h4>JavaScript Essentials 1</h4>
+                                                        <p>Cú pháp, biến, điều kiện, vòng lặp</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="certificate-card">
+                                                    <img src="images/2.png"
+                                                        alt="JV 2"
+                                                        onclick="openModal(this.src)">                                                    <div class="info">
+                                                        <h4>JavaScript Essentials 2</h4>
+                                                        <p>Function, DOM, tư duy lập trình Web</p>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+
+                                            <h3>Dự án tiêu biểu</h3>
+                                            <p>Một số sản phẩm tôi đã thực hiện để rèn luyện kỹ năng:</p>
+
+                                            <div class="project-card">
+                                                <i class="fas fa-laptop-code"></i>
+                                                <div>
+                                                    <h4>Hệ thống Quản lý Gym Master</h4>
+                                                    <p>Phần mềm Desktop quản lý phòng tập, tích hợp phần cứng để kiểm soát ra vào tự động qua cổng Serial Port và quản lý doanh thu.</p>
+                                                </div>
+                                            </div>
+                                            <div class="project-card">
+                                                <i class="fas fa-clipboard-list"></i>
+                                                <div>
+                                                    <h4>GoFit - Personal Trainer App</h4>
+                                                    <p>Ứng dụng di động đa nền tảng (iOS/Android) hỗ trợ tập luyện cá nhân hóa, tính toán chỉ số TDEE/BMI.</p>
+                                                </div>
+                                            </div>
+
+                                        </article>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            <div id="footer">
+                    <div class="container">
+                        <div class="row">
+                            <section class="col-3 col-6-narrower col-12-mobilep">
+                                <h3>Liên kết hữu ích</h3>
+                                <ul class="links">
+                                    <li><a href="#">Tài liệu học Java</a></li>
+                                    <li><a href="#">Thủ thuật máy tính</a></li>
+                                    <li><a href="#">GitHub của tôi</a></li>
+                                    <li><a href="#">Dự án đã làm</a></li>
+                                </ul>
+                            </section>
+                            <section class="col-3 col-6-narrower col-12-mobilep">
+                                <h3>Mạng xã hội</h3>
+                                <ul class="links">
+                                    <li><a href="#">Facebook</a></li>
+                                    <li><a href="#">GitHub</a></li>
+                            </section>
+                            <section class="col-6 col-12-narrower">
+                                <h3>Gửi tin nhắn cho tôi</h3>
+                                <form>
+                                    <div class="row gtr-50">
+                                        <div class="col-6 col-12-mobilep">
+                                            <input type="text" name="name" id="name" placeholder="Họ và tên" />
+                                        </div>
+                                        <div class="col-6 col-12-mobilep">
+                                            <input type="email" name="email" id="email" placeholder="Email" />
+                                        </div>
+                                        <div class="col-12">
+                                            <textarea name="message" id="message" placeholder="Nội dung tin nhắn" rows="5"></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <ul class="actions">
+                                                <li><input type="submit" class="button alt" value="Gửi tin nhắn" /></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </form>
+                            </section>
+                        </div>
+                    </div>
+
+                    <ul class="icons">
+                           
+                            <li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+                            <li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+                            
+                        </ul>
+
+                    <div class="copyright">
+                            <ul class="menu">
+                                <li>&copy; Bản quyền thuộc về Quangvig.</li>
+                            </ul>
+                        </div>
+
+                </div>
+
+
+                <script>
+                    function openModal(src) {
+                        const modal = document.getElementById("imgModal");
+                        const modalImg = document.getElementById("modalImg");
+
+                        modal.style.display = "flex";
+                        modalImg.src = src;
+                    }
+
+                    function closeModal() {
+                        document.getElementById("imgModal").style.display = "none";
+                    }
+                    </script>
+
+
+
+
+
+
+
+        </div>
+
+        <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.dropotron.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+
+    </body>
+</html>

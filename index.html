@@ -1,0 +1,282 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Phan Nhật Quang | Portfolio</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+
+	<style>
+		/* ===== HERO BANNER ===== */
+		#banner {
+			background-image: url("images/banner.jpg");
+			background-position: center;
+			background-size: cover;
+			min-height: 100vh;
+			display: flex;
+			align-items: center;
+			position: relative;
+			overflow: hidden;
+		}
+
+		#banner::before {
+			content: '';
+			position: absolute;
+			inset: 0;
+			background: linear-gradient(
+				120deg,
+				rgba(0,0,0,0.85),
+				rgba(0,0,0,0.55)
+			);
+			z-index: 1;
+		}
+
+		#banner .content {
+			position: relative;
+			z-index: 2;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 4em;
+			margin: 0 auto;
+			padding: 0 8%;
+			max-width: 1200px;
+			width: 100%;
+		}
+
+		/* ===== TEXT ===== */
+		#banner .text {
+			color: #fff;
+			max-width: 560px;
+		}
+
+		.badge {
+			display: inline-block;
+			background: rgba(52,152,219,0.15);
+			color: #5dade2;
+			padding: .4em 1em;
+			border-radius: 20px;
+			font-size: .8em;
+			letter-spacing: 1px;
+			margin-bottom: 1.5em;
+			text-transform: uppercase;
+		}
+
+		#banner h1 {
+			font-size: 3em;
+			font-weight: 800;
+			line-height: 1.2;
+			margin-bottom: .4em;
+		}
+
+		#banner h1 span {
+			color: #5dade2;
+		}
+
+		#banner p {
+			font-size: 1.15em;
+			color: #dddddd;
+			line-height: 1.7;
+			margin-bottom: 2.2em;
+		}
+
+		/* ===== BUTTONS ===== */
+		.actions {
+			display: flex;
+			gap: 1em;
+		}
+
+		.actions .button.primary {
+			background: #3498db;
+			color: #fff;
+			border-radius: 30px;
+			padding: 0.9em 2.2em;
+			font-weight: 600;
+		}
+
+		.actions .button.primary:hover {
+			background: #2980b9;
+		}
+
+		.actions .button.outline {
+			background: transparent;
+			border: 2px solid rgba(255,255,255,0.4);
+			color: #fff;
+			border-radius: 30px;
+			padding: 0.9em 2.2em;
+			font-weight: 600;
+		}
+
+		.actions .button.outline:hover {
+			border-color: #3498db;
+			color: #3498db;
+		}
+
+		/* ===== AVATAR ===== */
+		.avatar {
+			width: 300px;
+			height: 400px;
+			border-radius: 20px;
+			object-fit: cover;
+			box-shadow: 0 30px 60px rgba(0,0,0,0.7);
+			border: 3px solid rgba(255,255,255,0.15);
+			transition: transform .3s ease;
+		}
+
+		.avatar:hover {
+			transform: translateY(-10px);
+		}
+
+		/* ===== RESPONSIVE ===== */
+		@media screen and (max-width: 900px) {
+			#banner .content {
+				flex-direction: column-reverse;
+				text-align: center;
+			}
+
+			.actions {
+				justify-content: center;
+				flex-wrap: wrap;
+			}
+
+			.avatar {
+				width: 230px;
+				height: 310px;
+			}
+		}
+	</style>
+</head>
+
+<body class="is-preload">
+<div id="page-wrapper">
+
+	<!-- HEADER -->
+	<div id="header">
+		<nav id="nav">
+			<ul>
+				<li class="current"><a href="index.html">Trang chủ</a></li>
+				<li><a href="left-sidebar.html">Profile & Kỹ năng</a></li>
+				<li><a href="networking-theory.html">Networking</a></li>
+				<li><a href="right-sidebar.html">Blog cá nhân</a></li>
+				<li><a href="two-sidebar.html">Dự án Demo</a></li>
+				<li><a href="no-sidebar.html">Liên hệ</a></li>
+			</ul>
+		</nav>
+	</div>
+
+	<!-- HERO -->
+	<section id="banner">
+<div class="content">
+
+	<div class="text">
+		<span class="badge">Personal Motto</span>
+
+		<h1>
+			Code <span>có hiểu</span>,<br>
+			Không chỉ chạy
+		</h1>
+
+		<p>
+			Lập trình đâu chỉ viết câu<br>
+			Cú pháp đúng, chạy lâu đã là xong<br><br>
+
+			Quan trọng là hiểu hệ thống<br>
+			Vận hành – kết nối – mở rộng về sau
+		</p>
+
+		<div class="actions">
+			<a href="networking-theory.html" class="button primary">Kiến thức nền tảng</a>
+			<a href="no-sidebar.html" class="button outline">Liên hệ</a>
+		</div>
+	</div>
+
+	<img src="images/cv.jpg" alt="Phan Nhật Quang" class="avatar">
+
+</div>
+
+	</section>
+	<section class="wrapper style2">
+	<div class="container">
+		<header class="major">
+			<h2>Về tôi</h2>
+			<p>Hành trình học tập & định hướng phát triển</p>
+		</header>
+
+		<div class="row">
+			<div class="col-6 col-12-medium">
+				<p>
+					Tôi là <strong>Phan Nhật Quang</strong>, sinh viên năm 4 ngành
+					<strong>Công nghệ thông tin – chuyên ngành Công nghệ phần mềm</strong>
+					tại Đại học Công nghệ TP. Hồ Chí Minh (HUTECH).
+				</p>
+
+				<p>
+					Trong quá trình học tập, tôi tập trung xây dựng nền tảng vững chắc
+					về <strong>lập trình, mạng máy tính và tư duy hệ thống</strong>,
+					không chỉ dừng lại ở việc “code chạy” mà còn hiểu
+					<strong>vì sao hệ thống hoạt động như vậy</strong>.
+				</p>
+
+				<p>
+					Mục tiêu của tôi là phát triển theo hướng
+					<strong>Software Engineer</strong>,
+					có khả năng làm việc tốt với cả frontend, backend
+					và các vấn đề liên quan đến networking.
+				</p>
+			</div>
+
+			<div class="col-6 col-12-medium">
+				<ul class="feature-icons">
+					<li class="icon solid fa-code">Lập trình Java, JavaScript</li>
+					<li class="icon solid fa-network-wired">Kiến thức Networking cơ bản</li>
+					<li class="icon solid fa-database">Làm việc với CSDL</li>
+					<li class="icon solid fa-desktop">Java Desktop (Swing)</li>
+					<li class="icon solid fa-tools">Fix lỗi, cài máy, build PC</li>
+					<li class="icon solid fa-graduation-cap">Tư duy học thuật nghiêm túc</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="wrapper style2">
+	<div class="container">
+		<header class="major">
+			<h2>Định hướng phát triển</h2>
+			<p>Con đường tôi đang theo đuổi</p>
+		</header>
+
+		<p>
+			Trong thời gian tới, tôi tập trung hoàn thiện kiến thức nền tảng
+			về <strong>lập trình phần mềm, networking và web</strong>,
+			đồng thời rèn luyện khả năng đọc tài liệu kỹ thuật
+			và làm việc với các dự án thực tế.
+		</p>
+
+		<p>
+			Tôi mong muốn có cơ hội <strong>thực tập hoặc tham gia các dự án</strong>
+			liên quan đến phát triển phần mềm,
+			nơi tôi có thể học hỏi từ những người đi trước
+			và áp dụng kiến thức đã học vào môi trường chuyên nghiệp.
+		</p>
+
+		<ul class="actions">
+			<li><a href="two-sidebar.html" class="button primary">Xem dự án</a></li>
+			<li><a href="no-sidebar.html" class="button alt">Liên hệ hợp tác</a></li>
+		</ul>
+	</div>
+</section>
+
+
+</div>
+
+<!-- SCRIPT -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.dropotron.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

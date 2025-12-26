@@ -1,0 +1,420 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Chi tiết Blog - </title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <style>
+            html { scroll-behavior: smooth; }
+            .blog-post-detail { margin-bottom: 4em; padding-bottom: 4em; border-bottom: 2px dashed #e0e0e0; scroll-margin-top: 2em; }
+            .blog-post-detail:last-child { border-bottom: none; }
+            .blog-header h2 { color: #3d4449; font-size: 2em; margin-bottom: 0.2em; }
+            .blog-meta { color: #888; font-style: italic; font-size: 0.9em; }
+            .blog-content p { text-align: justify; line-height: 1.8; margin-bottom: 1.5em; }
+            .sticky-sidebar { position: sticky; top: 2em; background: #f9f9f9; padding: 1.5em; border-radius: 8px; border-left: 4px solid #3498db; }
+            .toc-list li { margin-bottom: 0.8em; border-bottom: 1px solid #eee; padding-bottom: 0.5em; }
+            .toc-list li a:hover { color: #3498db; padding-left: 5px; transition: all 0.2s; }
+        </style>
+    </head>
+    <body class="is-preload">
+        <div id="page-wrapper">
+
+            <div id="header">
+                    
+                    <nav id="nav">
+                        <ul>
+                            <li><a href="index.html">Trang chủ</a></li>
+                            <li><a href="left-sidebar.html">Profile & Kỹ năng</a></li>
+                            <li><a href="networking-theory.html">Networking</a></li>
+                            <li class="current"><a href="right-sidebar.html">Blog cá nhân</a></li>
+                            <li><a href="two-sidebar.html">Dự án Demo</a></li>
+                            <li><a href="no-sidebar.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+            <section class="wrapper style1">
+                    <div class="container">
+                        <div class="row gtr-200">
+                            
+                            <div class="col-8 col-12-narrower">
+                                <div id="content">
+
+                                    <article id="java" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Lộ trình học Java Backend: Từ Zero đến Hero</h2>
+                                            <span class="blog-meta">15/12/2025 | Chuyên mục: Coding</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\java.png" alt="" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Trong thế giới lập trình đầy biến động với sự nổi lên của AI và hàng loạt ngôn ngữ mới như Go hay Rust, <strong>Java</strong> vẫn đứng vững như một "tượng đài" không thể thay thế trong khối doanh nghiệp (Enterprise). Lý do tôi chọn Java không phải vì nó dễ học (thực tế nó khá dài dòng - Verbose), mà vì tính ổn định, hệ sinh thái JVM mạnh mẽ và cơ hội nghề nghiệp cực kỳ rộng mở tại Việt Nam. Tuy nhiên, sai lầm lớn nhất của sinh viên năm nhất là vội vàng nhảy vào học Framework (Spring Boot) khi chưa nắm vững nền tảng.</p>
+
+                                            <h3>1. Giai đoạn nền tảng: Java Core & Tư duy OOP</h3>
+                                            <p>Bạn không thể xây nhà lầu trên nền cát. Trước khi gõ dòng code web đầu tiên, hãy đảm bảo bạn hiểu tường tận về 4 tính chất của Lập trình hướng đối tượng (OOP): Đóng gói, Kế thừa, Đa hình và Trừu tượng. Hãy tự trả lời được những câu hỏi như: Tại sao Interface lại linh hoạt hơn Abstract Class trong một số trường hợp? Cơ chế quản lý bộ nhớ (Heap/Stack) và Garbage Collection hoạt động ra sao? Hiểu sâu về Collections API (List, Set, Map) sẽ giúp bạn chọn đúng cấu trúc dữ liệu để tối ưu thuật toán thay vì cứ dùng bừa ArrayList cho mọi thứ.</p>
+
+                                            <h3>2. Giai đoạn kết nối dữ liệu: JDBC & SQL</h3>
+                                            <p>Dữ liệu là máu của ứng dụng. Đừng phụ thuộc vào Hibernate hay JPA ngay từ đầu. Hãy học cách viết câu lệnh SQL thuần (Raw SQL) để hiểu cách tối ưu truy vấn (Index, Join). Sau đó, hãy sử dụng JDBC để tự tay mở kết nối, tạo Statement và xử lý ResultSet. Quá trình này tuy cực khổ và nhiều code thừa (Boilerplate code), nhưng nó giúp bạn hiểu rõ "cái giá" của việc mở một kết nối xuống Database, từ đó trân trọng các cơ chế Connection Pooling sau này.</p>
+
+                                            <h3>3. Giai đoạn cất cánh: Spring Boot & Microservices</h3>
+                                            <p>Khi nền tảng đã vững, Spring Boot sẽ là đôi cánh giúp bạn bay cao. Lúc này, hãy học về Dependency Injection (DI) và Inversion of Control (IoC) - trái tim của Spring. Đừng chỉ học cách dùng Annotation (@Autowired, @Service), hãy hiểu tại sao Spring lại quản lý Bean như vậy. Cuối cùng, mở rộng kiến thức sang Docker, CI/CD và kiến trúc Microservices để sẵn sàng cho các dự án quy mô lớn.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="tcp-udp" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>TCP vs UDP: Cuộc chiến giữa "Chắc chắn" và "Tốc độ"</h2>
+                                            <span class="blog-meta">14/12/2025 | Chuyên mục: Network Programming</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\tcp vs udp.png" alt="TCP vs UDP Diagram" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Khi bước chân vào lập trình mạng (Socket Programming), câu hỏi đầu tiên bạn phải đối mặt là: "Nên dùng TCP hay UDP?". Nhiều bạn lầm tưởng TCP luôn tốt hơn vì nó tin cậy, nhưng thực tế mỗi giao thức sinh ra cho một mục đích khác nhau. Hiểu rõ bản chất tầng Transport Layer là chìa khóa để xây dựng ứng dụng hiệu năng cao.</p>
+
+                                            <h3>TCP (Transmission Control Protocol): "Gửi thư bảo đảm"</h3>
+                                            <p>TCP giống như bạn gửi một bức thư bảo đảm có ký nhận. Nó sử dụng cơ chế bắt tay 3 bước (3-way handshake) để thiết lập kết nối trước khi truyền dữ liệu. TCP đảm bảo gói tin đến nơi đúng thứ tự và không bị mất (nếu mất sẽ gửi lại).
+                                            <br><strong>Ứng dụng:</strong> Web (HTTP/HTTPS), Email (SMTP), File Transfer (FTP). Bất cứ thứ gì yêu cầu độ chính xác tuyệt đối 100%.</p>
+
+                                            <h3>UDP (User Datagram Protocol): "Bắn và Quên"</h3>
+                                            <p>Ngược lại, UDP giống như việc bạn hét lớn trong đám đông. Bạn cứ bắn gói tin đi mà không cần quan tâm người nhận có nghe thấy hay không. Nó không cần bắt tay, không kiểm tra lỗi, do đó tốc độ cực nhanh và độ trễ thấp (Low Latency).
+                                            <br><strong>Ứng dụng:</strong> Game Online (CS:GO, Valorant), Video Streaming, Voice Call (VoIP). Trong game FPS, việc mất 1 frame hình không quan trọng bằng việc hình ảnh được cập nhật tức thì.</p>
+
+                                            <p><strong>Kết luận:</strong> Nếu bạn làm Chat App, hãy chọn TCP (hoặc WebSocket trên TCP). Nếu bạn làm Game Server Real-time, UDP là vua.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="websocket" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>HTTP vs WebSocket: Khi nào website cần Real-time?</h2>
+                                            <span class="blog-meta">12/12/2025 | Chuyên mục: Network Programming</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\http vs websocket.jpg" alt="WebSocket Architecture" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Bạn đã bao giờ tự hỏi làm sao Facebook thông báo tin nhắn mới ngay lập tức mà không cần F5 lại trang? Đó không phải là phép thuật, đó là sự khác biệt giữa mô hình Request-Response truyền thống và mô hình Full-Duplex.</p>
+
+                                            <h3>Hạn chế của HTTP truyền thống</h3>
+                                            <p>HTTP là giao thức một chiều (Half-duplex). Client hỏi (Request), Server trả lời (Response) và đóng kết nối. Nếu bạn muốn làm chức năng Chat bằng HTTP, bạn phải dùng kỹ thuật <strong>Polling</strong>: Cứ 1 giây Client lại hỏi Server "Có tin nhắn mới không?". Cách này cực kỳ tốn tài nguyên và tạo độ trễ không cần thiết.</p>
+
+                                            <h3>Sức mạnh của WebSocket</h3>
+                                            <p>WebSocket giải quyết vấn đề này bằng cách tạo ra một "đường hầm" kết nối liên tục giữa Client và Server (Persistent Connection). Sau khi bắt tay ban đầu qua HTTP, kết nối được nâng cấp (Upgrade Header) lên WebSocket. Lúc này, Server có thể chủ động đẩy (Push) dữ liệu xuống Client bất cứ lúc nào mà không cần Client phải hỏi. Đây là công nghệ cốt lõi của Chat App, Game Online trên Web, bảng giá chứng khoán trực tuyến.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="nginx" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Tại sao Backend Dev phải biết cấu hình Nginx?</h2>
+                                            <span class="blog-meta">10/12/2025 | Chuyên mục: DevOps & Network</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\nginx.png" alt="Nginx Reverse Proxy" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Rất nhiều bạn viết xong API bằng Node.js hay Java Spring Boot, sau đó mở port 8080 và chạy trực tiếp trên môi trường Production. Đây là một lỗ hổng lớn về bảo mật và hiệu năng. Trong kiến trúc mạng hiện đại, bạn luôn cần một "người gác cổng" (Reverse Proxy) và <strong>Nginx</strong> là cái tên phổ biến nhất.</p>
+
+                                            <h3>Vai trò của Reverse Proxy</h3>
+                                            <p>Thay vì để người dùng truy cập thẳng vào App Server, Nginx sẽ đứng giữa hứng mọi request.
+                                            <ul>
+                                                <li><strong>Bảo mật:</strong> Giấu IP thật và công nghệ bên trong của Server.</li>
+                                                <li><strong>SSL Termination:</strong> Nginx sẽ đảm nhận việc giải mã HTTPS, giảm tải cho App Server để nó tập trung xử lý Logic.</li>
+                                                <li><strong>Load Balancing:</strong> Khi app của bạn lớn lên, bạn chạy 3-4 instance server. Nginx sẽ đóng vai trò điều phối viên, chia đều traffic cho các server này theo thuật toán Round Robin hoặc Least Connections.</li>
+                                            </ul>
+                                            </p>
+                                            <p>Học cách viết file `nginx.conf` cơ bản là kỹ năng sinh tồn bắt buộc của mọi Backend Developer ngày nay.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="gpu" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Tối ưu hóa GTX 1650: Chiến game AAA mượt mà</h2>
+                                            <span class="blog-meta">08/12/2025 | Chuyên mục: Hardware</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\nvidia.jpg" alt="" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Trong thời điểm bão giá linh kiện, <strong>GTX 1650</strong> vẫn là "chiến thần" quốc dân của sinh viên Việt Nam. Tuy nhiên, để chơi mượt các tựa game bom tấn như Elden Ring, Cyberpunk 2077 hay Black Myth: Wukong, chúng ta cần can thiệp sâu hơn một chút thay vì chỉ để mặc định (Stock). Hai kỹ thuật tôi thường dùng nhất là Undervolt và Upscaling.</p>
+
+                                            <h3>Nghệ thuật Undervolt</h3>
+                                            <p>Undervolt hiểu đơn giản là giảm lượng điện cấp cho GPU nhưng vẫn bắt nó chạy ở xung nhịp cao. Nghe vô lý nhưng lại rất thuyết phục! Các nhà sản xuất thường cấp thừa điện để đảm bảo an toàn, khiến card nóng và quạt hú to. Dùng MSI Afterburner, bấm Ctrl+F để mở Curve. Kéo điểm điện áp 900mV (hoặc thấp hơn tùy độ ngon của silicon) lên mức xung 1800MHz. Kết quả: Nhiệt độ giảm 5-8 độ C, quạt êm ru, xung nhịp ổn định không bị tụt (Throttling) khi chơi lâu.</p>
+
+                                            <h3>Phép màu từ FSR và XeSS</h3>
+                                            <p>Khi phần cứng đã đạt giới hạn, phần mềm sẽ cứu cánh. Các công nghệ như AMD FSR (FidelityFX Super Resolution) hay Intel XeSS hiện nay đã hỗ trợ GTX 1650. Cơ chế của nó là render game ở độ phân giải thấp (ví dụ 720p) cho nhẹ, sau đó dùng thuật toán để phóng to lên 1080p sắc nét. Hãy bật FSR ở chế độ "Quality" hoặc "Balanced", bạn sẽ thấy FPS tăng vọt từ 30 lên 50-60 mà hình ảnh gần như không bị mờ đi đáng kể. Đây là cứu cánh thực sự cho anh em máy yếu.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="game" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Review Where Winds Meet: Đỉnh cao Wuxia Open World</h2>
+                                            <span class="blog-meta">05/12/2025 | Chuyên mục: Gaming</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\Where-Winds-Meet-Release.png" alt="" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Nếu bạn đã chán ngấy các game kiếm hiệp "mì ăn liền" click chuột tự động (Auto-play), thì <strong>Where Winds Meet (Yến Vân Thập Lục Thanh)</strong> sẽ là một gáo nước lạnh giúp bạn tỉnh táo. Lấy bối cảnh thời Ngũ Đại Thập Quốc đầy loạn lạc, game mang đến một thế giới mở rộng lớn, tự do và đậm chất điện ảnh. Sau 50 giờ trải nghiệm bản Beta, tôi thực sự bị choáng ngợp bởi chiều sâu gameplay mà nhà phát triển Everstone Studio mang lại.</p>
+
+                                            <h3>Cơ chế chiến đấu: Võ thuật kết hợp phép thuật?</h3>
+                                            <p>Không, đó là Khinh công và Nội công! Bạn có thể chạy trên mặt nước, leo tường thẳng đứng, thậm chí đứng trên ngọn trúc như trong phim Ngọa Hổ Tàng Long. Hệ thống combat không chỉ là chặt chém (Hack & Slash) mà đòi hỏi kỹ năng Parry (đỡ đòn), né tránh và sử dụng Thái Cực Quyền để mượn lực đánh lực. Mỗi loại vũ khí từ Kiếm, Thương đến Cung đều có bộ kỹ năng riêng biệt, tạo nên sự đa dạng chiến thuật cực cao.</p>
+
+                                            <h3>Hệ thống nghề nghiệp độc đáo</h3>
+                                            <p>Điều làm tôi thích thú nhất là bạn không bắt buộc phải làm anh hùng cứu thế giới. Bạn có thể chọn làm một Kiến trúc sư đi xây nhà, một Thầy thuốc đi chữa bệnh cho NPC, hay một Thương nhân đi buôn chuyến. Thế giới trong game vận hành sống động, NPC có lịch trình sinh hoạt riêng chứ không đứng im một chỗ. Tuy nhiên, game vẫn còn khá nặng, anh em dùng GTX 1650 như tôi cần tinh chỉnh setting khá nhiều mới đạt được mức 60fps ổn định.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="pc" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Tự Build PC Gaming giá rẻ dưới 10 triệu đồng năm 2025</h2>
+                                            <span class="blog-meta">01/12/2025 | Chuyên mục: Hardware</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\cam-nang-build-pc-1.jpg" alt="" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Cầm 10 triệu trong tay, ra shop mua máy mới 100% thì chỉ được cấu hình văn phòng yếu nhớt. Nhưng nếu biết cách phối hợp linh kiện mới và cũ (2nd), bạn hoàn toàn có thể build được một cỗ máy chiến tốt League of Legends, CS:GO, Valorant ở mức Max Setting, thậm chí chơi được God of War. Dưới đây là công thức "bí truyền" tôi hay build cho khách hàng.</p>
+
+                                            <h3>Combo CPU + Main: i3-12100F + H610</h3>
+                                            <p>Đừng coi thường dòng i3! Con chip i3-12100F với 4 nhân 8 luồng, hiệu năng đơn nhân cực mạnh, ăn đứt các dòng i7 đời cũ (như i7-7700). Giá mới hiện tại rất rẻ, đi kèm main H610 là đủ dùng. Đây là nền tảng vững chắc để sau này nâng cấp lên i5-12400F nếu cần.</p>
+
+                                            <h3>Card màn hình: Chấp nhận rủi ro với hàng 2nd</h3>
+                                            <p>Với ngân sách này, mua VGA mới là không thể. Hãy săn tìm <strong>GTX 1660 Super</strong> hoặc <strong>RX 6600</strong> hàng cũ người dùng pass lại hoặc hàng trâu cày non còn bảo hành hãng. Hiệu năng của chúng gấp đôi GTX 1650. Tuy nhiên, cần biết cách test bằng Furmark và kiểm tra nhiệt độ kỹ càng (Hotspot không quá 90 độ) để tránh mua phải hàng nát.</p>
+
+                                            <h3>RAM và SSD: Đừng tiết kiệm</h3>
+                                            <p>RAM bây giờ rất rẻ, hãy lắp tối thiểu 16GB (2 thanh 8GB) để chạy Dual Channel, tăng băng thông xử lý. SSD bắt buộc phải là chuẩn NVMe M.2 (Gen 3 hoặc Gen 4), tốc độ nhanh gấp 5-10 lần SSD SATA thông thường, giúp load Win và game chỉ trong vài giây. Một bộ nguồn (PSU) công suất thực 550W chuẩn 80 Plus Bronze là mảnh ghép cuối cùng để đảm bảo hệ thống vận hành an toàn.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="cleancode" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Clean Code: Tại sao code chạy được thôi là chưa đủ?</h2>
+                                            <span class="blog-meta">28/11/2025 | Chuyên mục: Coding Best Practice</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\download.jpg" alt="Clean Code Illustration" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Khi mới bắt đầu học lập trình (như hồi tôi mới làm quen Java), mục tiêu duy nhất của tôi là: "Làm sao cho nó chạy không báo lỗi đỏ (Compile Error) là được". Nhưng khi dự án lớn dần lên, hoặc khi nhìn lại code mình viết cách đây 1 tháng, tôi nhận ra mình không hiểu gì cả. Đó là hậu quả của "Dirty Code". Code sạch (Clean Code) không chỉ giúp đồng nghiệp dễ đọc, mà giúp chính bản thân bạn trong tương lai không bị stress khi bảo trì.</p>
+
+                                            <h3>1. Đặt tên biến: Đừng đặt tên kiểu đánh đố</h3>
+                                            <p>Hãy tránh xa các kiểu đặt tên như `int d;` (d là gì? day? distance? data?). Hãy thay bằng `int elapsedTimeInDays;`. Tên biến dài một chút cũng không sao, miễn là nó mô tả chính xác nó chứa cái gì. Đừng dùng tên biến kiểu `List<String> list1;`, hãy dùng `List<String> userNames;`. Code là để đọc, hãy viết nó như văn xuôi.</p>
+
+                                            <h3>2. Quy tắc DRY (Don't Repeat Yourself)</h3>
+                                            <p>Nếu bạn thấy mình đang copy-paste một đoạn code giống hệt nhau ở 2 nơi khác nhau, hãy dừng lại ngay! Hãy tách đoạn code đó ra thành một hàm (Function/Method) riêng biệt và gọi lại nó. Việc lặp code khiến chương trình phình to và cực kỳ khó sửa lỗi (vì sửa chỗ này quên sửa chỗ kia). Trong Java, hãy tận dụng tính kế thừa và các Utility Class để tái sử dụng code hiệu quả.</p>
+
+                                            <h3>3. Hàm (Function) nên làm một việc duy nhất</h3>
+                                            <p>Một hàm `processUserData()` không nên vừa kiểm tra đăng nhập, vừa lấy dữ liệu từ DB, vừa gửi email chào mừng. Hãy tách nó ra thành `validateUser()`, `getUserFromDB()` và `sendWelcomeEmail()`. Một hàm lý tưởng chỉ nên dài từ 5-20 dòng. Nếu hàm của bạn dài quá màn hình máy tính, đã đến lúc Refactor (Tái cấu trúc) lại rồi đấy!</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="google" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Kỹ năng Google: Thứ quan trọng hơn cả thuộc lòng Code</h2>
+                                            <span class="blog-meta">25/11/2025 | Chuyên mục: Skills</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\google.jpg" alt="" /></span>
+                                        
+                                        <div class="blog-content">
+                                            <p>Có một sự thật phũ phàng: Senior Developer không phải là người nhớ hết mọi hàm API, họ là người biết cách tìm ra đáp án nhanh nhất. Trong ngành IT, công nghệ thay đổi từng giờ, bộ não con người không thể chứa hết mọi cú pháp. Vì vậy, kỹ năng sử dụng Google (Google Dorking) chính là vũ khí tối thượng phân biệt giữa Junior và Senior.</p>
+
+                                            <h3>Keyword là chìa khóa</h3>
+                                            <p>Đừng search kiểu kể lể: "Tại sao máy tính của tôi chạy code java bị lỗi màu đỏ?". Hãy search theo Keyword + Error Code: "Java NullPointerException JDBC connection". Kết quả sẽ chính xác hơn gấp 10 lần. Hãy tập thói quen đọc lỗi (Stack Trace) trong Console, copy dòng lỗi đầu tiên và paste vào Google. 99% trường hợp đã có người bị giống bạn và đã có câu trả lời trên StackOverflow.</p>
+
+                                            <h3>Các toán tử tìm kiếm thần thánh</h3>
+                                            <ul>
+                                                <li><code>site:stackoverflow.com [lỗi của bạn]</code>: Câu lệnh này ép Google chỉ hiển thị kết quả từ trang StackOverflow, loại bỏ các trang rác copy nội dung.</li>
+                                                <li><code>filetype:pdf [tên tài liệu]</code>: Cực hữu ích khi bạn muốn tìm sách giáo trình, tài liệu kỹ thuật chuẩn chỉnh định dạng PDF.</li>
+                                                <li><code>"cụm từ chính xác"</code>: Đặt từ khóa trong ngoặc kép để tìm chính xác cụm từ đó, không tìm các từ đồng nghĩa hay liên quan.</li>
+                                            </ul>
+                                            <p>Cuối cùng, đừng chỉ copy-paste code mù quáng (Copy-paste Driven Development). Sau khi tìm được đoạn code chạy được, hãy dành 5 phút đọc tài liệu chính hãng (Documentation) để hiểu tại sao nó chạy. Đó mới là cách học code bền vững.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="socket" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Java Socket Programming: Nền móng của mọi ứng dụng mạng</h2>
+                                            <span class="blog-meta">20/12/2025 | Chuyên mục: Java & Network</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\socket.png" alt="" /></span>
+
+                                        <div class="blog-content">
+                                            <p>Khi mới học lập trình mạng, tôi từng nghĩ rằng Socket là thứ gì đó rất “cao siêu”, chỉ dành cho các hệ thống lớn. Nhưng thực tế, mọi ứng dụng giao tiếp qua Internet – từ Chat App, Web Server cho đến Game Online – đều bắt đầu từ những dòng Socket cơ bản. Trong Java, Socket chính là cánh cửa đầu tiên giúp bạn bước vào thế giới Client – Server thực thụ.</p>
+
+                                            <h3>Socket TCP hoạt động như thế nào?</h3>
+                                            <p>Java cung cấp lớp <strong>ServerSocket</strong> để mở cổng và lắng nghe kết nối từ client. Khi một client gửi yêu cầu, server sẽ chấp nhận kết nối và tạo ra một đối tượng <strong>Socket</strong> riêng cho client đó. Từ thời điểm này, hai bên có thể trao đổi dữ liệu thông qua InputStream và OutputStream.</p>
+
+                                            <h3>Vấn đề hiệu năng và đa luồng</h3>
+                                            <p>Nếu server chỉ xử lý một client duy nhất, mọi thứ đều ổn. Nhưng khi có nhiều client cùng kết nối, server sẽ bị block nếu không dùng đa luồng. Đây là lý do Socket gần như luôn đi kèm với Multithreading. Mỗi client được xử lý trong một Thread riêng giúp server phản hồi nhanh và ổn định hơn.</p>
+
+                                            <p>Hiểu Socket không chỉ giúp bạn làm bài tập môn Network, mà còn giúp bạn hiểu sâu bản chất của HTTP, WebSocket và các framework backend sau này.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="client-server" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Mô hình Client – Server: Trái tim của Internet</h2>
+                                            <span class="blog-meta">19/12/2025 | Chuyên mục: Network Programming</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\Client.jpg" alt="" /></span>
+
+                                        <div class="blog-content">
+                                            <p>Nếu phải chọn ra một khái niệm quan trọng nhất trong lập trình mạng, tôi sẽ không ngần ngại chọn mô hình <strong>Client – Server</strong>. Đây là kiến trúc đứng sau mọi website, ứng dụng di động và hệ thống API mà chúng ta sử dụng hằng ngày.</p>
+
+                                            <h3>Client và Server làm gì?</h3>
+                                            <p>Client là phía chủ động gửi yêu cầu, có thể là trình duyệt web, app điện thoại hoặc phần mềm desktop. Server là phía tiếp nhận yêu cầu, xử lý logic nghiệp vụ và trả kết quả về cho client. Sự phân tách này giúp hệ thống rõ ràng, dễ phát triển và dễ bảo trì.</p>
+
+                                            <h3>Ưu và nhược điểm</h3>
+                                            <p>Ưu điểm lớn nhất của mô hình Client – Server là khả năng mở rộng. Một server có thể phục vụ hàng ngàn client cùng lúc. Tuy nhiên, nếu server quá tải, toàn bộ hệ thống sẽ bị ảnh hưởng. Đây là lý do các kỹ thuật như Load Balancing và Microservices ra đời.</p>
+
+                                            <p>Hiểu rõ Client – Server sẽ giúp bạn tiếp cận backend, cloud và DevOps một cách dễ dàng hơn rất nhiều.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="thread" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Multithreading trong Java: Sức mạnh song song</h2>
+                                            <span class="blog-meta">18/12/2025 | Chuyên mục: Java Core</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\java-multithread.png" alt="" /></span>
+
+                                        <div class="blog-content">
+                                            <p>Khi server của bạn bắt đầu có nhiều người dùng, việc xử lý tuần tự từng request là không thể chấp nhận được. Đây chính là lúc Multithreading trong Java phát huy sức mạnh. Đa luồng giúp ứng dụng tận dụng tối đa tài nguyên CPU và phản hồi nhanh hơn.</p>
+
+                                            <h3>Thread và Runnable</h3>
+                                            <p>Java cho phép tạo luồng thông qua lớp <strong>Thread</strong> hoặc interface <strong>Runnable</strong>. Mỗi client kết nối tới server có thể được xử lý trong một luồng riêng, tránh tình trạng “chờ đợi lẫn nhau”.</p>
+
+                                            <h3>Thread Pool – giải pháp chuyên nghiệp</h3>
+                                            <p>Tạo quá nhiều Thread sẽ gây tốn bộ nhớ và giảm hiệu năng. Vì vậy, Java cung cấp <strong>ExecutorService</strong> để quản lý Thread Pool. Đây là cách làm chuẩn trong các server hiện đại như Tomcat hay Spring Boot.</p>
+
+                                            <p>Nắm vững Multithreading giúp bạn viết backend ổn định, tránh crash khi lượng truy cập tăng cao.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="eventloop" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>JavaScript Event Loop: Bí mật phía sau bất đồng bộ</h2>
+                                            <span class="blog-meta">17/12/2025 | Chuyên mục: JavaScript</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\event-loop.jpeg" alt="" /></span>
+
+                                        <div class="blog-content">
+                                            <p>Nhiều người ngạc nhiên khi biết JavaScript chỉ có một luồng (Single-thread) nhưng vẫn xử lý được hàng loạt tác vụ bất đồng bộ. Bí mật nằm ở cơ chế <strong>Event Loop</strong>, thứ giúp JavaScript “giả vờ” làm nhiều việc cùng lúc.</p>
+
+                                            <h3>Call Stack, Queue và Promise</h3>
+                                            <p>Call Stack xử lý các hàm đồng bộ. Khi gặp tác vụ bất đồng bộ như setTimeout hay fetch API, callback sẽ được đẩy vào Queue. Promise thì được đưa vào Microtask Queue với độ ưu tiên cao hơn.</p>
+
+                                            <h3>Tại sao phải hiểu Event Loop?</h3>
+                                            <p>Nếu không hiểu Event Loop, bạn rất dễ viết code lỗi thứ tự thực thi hoặc gặp race condition. Đây là kiến thức bắt buộc khi làm việc với React, Vue hay Node.js.</p>
+
+                                            <p>Event Loop không chỉ là lý thuyết, mà là nền tảng cho mọi ứng dụng JavaScript hiện đại.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="fetch" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>Fetch API vs Axios: Chọn công cụ nào cho dự án?</h2>
+                                            <span class="blog-meta">16/12/2025 | Chuyên mục: JavaScript</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\Axios-la-gi-2.jpg" alt="" /></span>
+
+                                        <div class="blog-content">
+                                            <p>Khi gọi API trong JavaScript, hai cái tên phổ biến nhất là Fetch API và Axios. Cả hai đều mạnh, nhưng mỗi công cụ phù hợp với một loại dự án khác nhau.</p>
+
+                                            <h3>Fetch – đơn giản và gọn nhẹ</h3>
+                                            <p>Fetch là API có sẵn trong trình duyệt, không cần cài thêm thư viện. Tuy nhiên, Fetch không tự động xử lý lỗi HTTP và cú pháp khá dài dòng khi làm việc với JSON.</p>
+
+                                            <h3>Axios – linh hoạt cho dự án lớn</h3>
+                                            <p>Axios hỗ trợ interceptor, timeout và tự động chuyển đổi JSON. Với các project lớn hoặc cần quản lý token đăng nhập, Axios là lựa chọn an toàn hơn.</p>
+
+                                            <p>Việc chọn Fetch hay Axios không quan trọng bằng việc bạn hiểu rõ cách HTTP hoạt động phía sau.</p>
+                                        </div>
+                                    </article>
+
+                                    <article id="rest" class="blog-post-detail">
+                                        <div class="blog-header">
+                                            <h2>RESTful API: Chuẩn giao tiếp của thế giới Web</h2>
+                                            <span class="blog-meta">15/12/2025 | Chuyên mục: Web & Network</span>
+                                        </div>
+                                        <span class="image featured"><img src="images\http-method-for-restful-apis.png" alt="" /></span>
+
+                                        <div class="blog-content">
+                                            <p>RESTful API là chuẩn thiết kế API phổ biến nhất hiện nay. Hầu hết các hệ thống web, mobile app và microservices đều dựa trên REST để giao tiếp.</p>
+
+                                            <h3>Các HTTP Method quan trọng</h3>
+                                            <p>GET dùng để lấy dữ liệu, POST để tạo mới, PUT để cập nhật và DELETE để xóa. Việc sử dụng đúng HTTP Method giúp API rõ ràng và dễ hiểu.</p>
+
+                                            <h3>Tại sao REST lại được ưa chuộng?</h3>
+                                            <p>REST đơn giản, dễ mở rộng và không phụ thuộc vào nền tảng. API REST thường trả dữ liệu dạng JSON, giúp frontend và backend giao tiếp hiệu quả.</p>
+
+                                            <p>Nắm vững RESTful API là bước bắt buộc để trở thành Backend Developer chuyên nghiệp.</p>
+                                        </div>
+                                    </article>
+
+
+
+
+                                </div>
+                            </div>
+
+                            <div class="col-4 col-12-narrower">
+	<div id="sidebar" class="sticky-sidebar">
+		<section>
+			<h3>Mục lục bài viết</h3>
+			<p style="font-size:0.9em;color:#666;">
+				Tổng hợp các bài viết về Coding, Network, Hardware & Gaming
+			</p>
+
+			<ul class="links toc-list">
+				<li><a href="#java">1. Lộ trình học Java Backend</a></li>
+				<li><a href="#tcp-udp">2. TCP vs UDP</a></li>
+				<li><a href="#websocket">3. HTTP vs WebSocket</a></li>
+				<li><a href="#nginx">4. Tại sao cần Nginx?</a></li>
+				<li><a href="#gpu">5. Tối ưu GTX 1650</a></li>
+				<li><a href="#game">6. Review Where Winds Meet</a></li>
+				<li><a href="#pc">7. Build PC dưới 10 triệu</a></li>
+				<li><a href="#cleancode">8. Clean Code</a></li>
+				<li><a href="#google">9. Kỹ năng Google</a></li>
+				<li><a href="#socket">10. Java Socket TCP</a></li>
+				<li><a href="#client-server">11. Client – Server</a></li>
+				<li><a href="#thread">12. Multithreading Java</a></li>
+				<li><a href="#eventloop">13. JS Event Loop</a></li>
+				<li><a href="#fetch">14. Fetch vs Axios</a></li>
+				<li><a href="#rest">15. RESTful API</a></li>
+			</ul>
+
+			<hr>
+
+			<ul style="list-style:none;padding-left:0;font-size:0.9em;color:#555">
+				<li>📌 Tổng bài viết: <strong>15</strong></li>
+				<li>💻 Chủ đề chính: Backend & Network</li>
+				<li>🎮 Sở thích: Game & Hardware</li>
+			</ul>
+
+			<a href="right-sidebar.html"
+			   class="button alt icon solid fa-arrow-left"
+			   style="width:100%;margin-top:1em">
+			   Quay lại Blog Feed
+			</a>
+		</section>
+	</div>
+</div>
+
+
+                        </div>
+                    </div>
+                </section>
+
+            <div id="footer">
+                    <div class="copyright">
+                        <ul class="menu">
+                            <li>&copy; Bản quyền thuộc về Quangvig.</li>
+                        </ul>
+                    </div>
+                </div>
+
+        </div>
+
+        <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.dropotron.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+
+    </body>
+</html>
